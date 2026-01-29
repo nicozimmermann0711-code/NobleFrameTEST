@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>LUNARA – Curated Intimacy | Exklusive Dessous & Lingerie</title>
+    <meta name="title" content="LUNARA – Curated Intimacy | Exklusive Dessous & Lingerie">
+    <meta name="description" content="Handverlesene Dessous & Lingerie, persönlich kuratiert. 100% Diskretion garantiert. Premium Qualität, individueller Service.">
+    <meta name="keywords" content="Dessous, Lingerie, Premium, Diskret, Curated, Exklusiv">
+    <meta name="author" content="LUNARA">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://lunara.de/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lunara.de/">
+    <meta property="og:title" content="LUNARA – Curated Intimacy">
+    <meta property="og:description" content="Handverlesene Dessous & Lingerie, persönlich kuratiert. 100% Diskretion garantiert.">
+    <meta property="og:image" content="https://lunara.de/assets/img/og-image.png">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:site_name" content="LUNARA">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://lunara.de/">
+    <meta name="twitter:title" content="LUNARA – Curated Intimacy">
+    <meta name="twitter:description" content="Handverlesene Dessous & Lingerie, persönlich kuratiert. 100% Diskretion garantiert.">
+    <meta name="twitter:image" content="https://lunara.de/assets/img/og-image.png">
+    
+    <!-- Security Headers -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; form-action 'self';">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#F0C0C0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="LUNARA">
+    <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%23F0C0C0' stroke-width='2'/%3E%3Cpath d='M16 4 Q26 16 16 28' fill='none' stroke='%23F0C0C0' stroke-width='1.5'/%3E%3C/svg%3E">
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Config (before main.js) -->
+    <script src="js/config.js"></script>
+</head>
+<body>
+    <!-- Skip Link for A11y -->
+    <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+    
+    <!-- BOOT SCREEN -->
+    <div class="boot-screen" id="bootScreen" role="status" aria-label="Seite lädt">
+        <div class="boot-starfield" id="bootStarfield" aria-hidden="true"></div>
+        <div class="boot-asteroid-field" id="bootAsteroidField" aria-hidden="true"></div>
+        <div class="boot-content">
+            <div class="boot-moon-glow" aria-hidden="true"></div>
+            <div class="boot-moon-container" aria-hidden="true">
+                <svg class="boot-moon-svg" viewBox="0 0 100 100" aria-hidden="true">
+                    <circle class="boot-moon-circle" cx="50" cy="50" r="45"/>
+                    <path class="boot-moon-phase" d="M50 5 Q80 50 50 95"/>
+                </svg>
+                <div class="boot-moon-rings">
+                    <div class="boot-ring"></div>
+                    <div class="boot-ring"></div>
+                    <div class="boot-ring"></div>
+                </div>
+            </div>
+            <h1 class="boot-title">LUNARA</h1>
+            <p class="boot-tagline">Curated Intimacy</p>
+        </div>
+        <div class="boot-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+            <div class="boot-progress-bar"></div>
+        </div>
+    </div>
+
+    <!-- COSMIC BACKGROUND (decorative) -->
+    <div class="cosmic-bg" aria-hidden="true">
+        <div class="nebula nebula-1"></div>
+        <div class="nebula nebula-2"></div>
+        <div class="nebula nebula-3"></div>
+        <div class="particle-layer" id="particleLayer"></div>
+        <div class="shooting-stars" id="shootingStars"></div>
+    </div>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="nav" role="navigation" aria-label="Hauptnavigation">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="LUNARA - Zur Startseite">
+                <svg class="nav-logo-icon" viewBox="0 0 50 50" aria-hidden="true">
+                    <circle cx="25" cy="25" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M25 5 Q40 25 25 45" fill="none" stroke="currentColor" stroke-width="1"/>
+                </svg>
+                <span class="nav-logo-text">LUNARA</span>
+            </a>
+            
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#about" class="nav-link" role="menuitem" data-text="Über mich">Über mich</a></li>
+                <li role="none"><a href="#collection" class="nav-link" role="menuitem" data-text="Kollektion">Kollektion</a></li>
+                <li role="none"><a href="#rating" class="nav-link" role="menuitem" data-text="6-Punkte">6-Punkte</a></li>
+                <li role="none"><a href="#rewards" class="nav-link" role="menuitem" data-text="Rewards">Rewards</a></li>
+                <li role="none"><a href="#merch" class="nav-link" role="menuitem" data-text="Merch">Merch</a></li>
+                <li role="none"><a href="#faq" class="nav-link" role="menuitem" data-text="FAQ">FAQ</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Theme wechseln" aria-pressed="false">
+                    <div class="theme-toggle-track">
+                        <span class="theme-icon theme-icon--sun" aria-hidden="true">☀️</span>
+                        <span class="theme-icon theme-icon--moon" aria-hidden="true">🌙</span>
+                        <div class="theme-toggle-thumb"></div>
+                    </div>
+                </button>
+                
+                <div class="lang-selector" id="langSelector">
+                    <button class="lang-current" aria-haspopup="listbox" aria-expanded="false" aria-label="Sprache wählen: Deutsch">
+                        <span class="lang-flag" aria-hidden="true">🇩🇪</span>
+                        <span class="lang-code">DE</span>
+                        <svg class="lang-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="lang-dropdown" role="listbox" aria-label="Verfügbare Sprachen">
+                        <button class="lang-option active" data-lang="de" role="option" aria-selected="true"><span aria-hidden="true">🇩🇪</span> Deutsch</button>
+                        <button class="lang-option" data-lang="en" role="option" aria-selected="false"><span aria-hidden="true">🇬🇧</span> English</button>
+                        <button class="lang-option" data-lang="pl" role="option" aria-selected="false"><span aria-hidden="true">🇵🇱</span> Polski</button>
+                    </div>
+                </div>
+                
+                <button class="btn-login" id="loginBtn" aria-haspopup="dialog">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+                    </svg>
+                    <span>Login</span>
+                </button>
+            </div>
+            
+            <button class="burger" id="burgerMenu" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu">
+                <span class="burger-line" aria-hidden="true"></span>
+                <span class="burger-line" aria-hidden="true"></span>
+                <span class="burger-line" aria-hidden="true"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile Navigation" hidden>
+        <div class="mobile-menu-bg" aria-hidden="true"></div>
+        <div class="mobile-menu-content">
+            <a href="#about" class="mobile-link">Über mich</a>
+            <a href="#collection" class="mobile-link">Kollektion</a>
+            <a href="#rating" class="mobile-link">6-Punkte</a>
+            <a href="#rewards" class="mobile-link">Rewards</a>
+            <a href="#merch" class="mobile-link">Merch</a>
+            <a href="#faq" class="mobile-link">FAQ</a>
+            <button class="btn-primary mobile-login">Login / Registrieren</button>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+        <!-- HERO -->
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <div class="hero-badge reveal">
+                    <span class="hero-badge-pulse" aria-hidden="true"></span>
+                    <span class="hero-badge-text">Exklusiv & 100% Diskret</span>
+                </div>
+                <h1 class="hero-title reveal" id="hero-title">
+                    <span class="hero-title-line">Curated</span>
+                    <span class="hero-title-line hero-title-gradient">Intimacy</span>
+                </h1>
+                <p class="hero-subtitle reveal">Handverlesene Dessous & Lingerie, persönlich für dich kuratiert.<br>Erlebe Luxus, der nur dir gehört.</p>
+                <div class="hero-cta reveal">
+                    <a href="#collection" class="btn-primary btn-glow">
+                        <span>Kollektion entdecken</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#about" class="btn-secondary"><span>Mehr erfahren</span></a>
+                </div>
+            </div>
+            <div class="hero-moon-phases" aria-hidden="true">
+                <div class="moon-phase"></div><div class="moon-phase"></div><div class="moon-phase"></div><div class="moon-phase"></div>
+                <div class="moon-phase"></div><div class="moon-phase"></div><div class="moon-phase"></div><div class="moon-phase"></div>
+            </div>
+            <div class="scroll-indicator" aria-hidden="true">
+                <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section section--about" id="about" aria-labelledby="about-title">
+            <div class="section-bg-orbs" aria-hidden="true">
+                <div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div>
+            </div>
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image reveal" aria-hidden="true">
+                        <div class="about-image-wrapper">
+                            <div class="about-image-placeholder">
+                                <svg viewBox="0 0 100 100">
+                                    <circle cx="50" cy="35" r="20" fill="var(--rose)" opacity="0.3"/>
+                                    <path d="M50 55 Q30 70 35 100 L65 100 Q70 70 50 55" fill="var(--rose)" opacity="0.2"/>
+                                </svg>
+                            </div>
+                            <div class="about-image-overlay"></div>
+                        </div>
+                        <div class="about-image-frame"></div>
+                        <div class="about-image-glow"></div>
+                    </div>
+                    <div class="about-content">
+                        <span class="section-tag reveal">Über mich</span>
+                        <h2 class="section-title reveal" id="about-title">Deine persönliche<br><span class="text-gradient">Kuratorin</span></h2>
+                        <p class="reveal">Willkommen bei LUNARA. Ich kuratiere exklusive Dessous & Lingerie, die nicht nur deinen Körper, sondern auch deine Seele berühren.</p>
+                        <p class="reveal">Jedes Stück wird persönlich ausgewählt – mit höchster Sorgfalt für Qualität, Ästhetik und das gewisse Etwas, das dich besonders macht.</p>
+                        <p class="reveal">Diskretion ist dabei mein höchstes Gebot. Deine Geheimnisse bleiben bei mir – versprochen.</p>
+                        <div class="about-signature reveal">— L.</div>
+                        <div class="about-stats reveal" role="list" aria-label="Statistiken">
+                            <div class="stat" role="listitem">
+                                <span class="stat-number" data-count="500">0</span>
+                                <span class="stat-label">Happy Clients</span>
+                            </div>
+                            <div class="stat" role="listitem">
+                                <span class="stat-number" data-count="100">0</span><span class="stat-suffix">%</span>
+                                <span class="stat-label">Diskret</span>
+                            </div>
+                            <div class="stat" role="listitem">
+                                <span class="stat-number" data-count="24">0</span><span class="stat-suffix">/7</span>
+                                <span class="stat-label">Support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COLLECTION -->
+        <section class="section section--collection" id="collection" aria-labelledby="collection-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag reveal">Kollektion</span>
+                    <h2 class="section-title reveal" id="collection-title">Entdecke <span class="text-gradient">deine Wünsche</span></h2>
+                </div>
+                <div class="collection-filter reveal" role="group" aria-label="Kollektion filtern">
+                    <button class="filter-btn active" data-filter="all" aria-pressed="true">Alle</button>
+                    <button class="filter-btn" data-filter="panties" aria-pressed="false">Panties</button>
+                    <button class="filter-btn" data-filter="bras" aria-pressed="false">BHs</button>
+                    <button class="filter-btn" data-filter="sets" aria-pressed="false">Sets</button>
+                    <button class="filter-btn" data-filter="bodys" aria-pressed="false">Bodys</button>
+                    <button class="filter-btn" data-filter="socks" aria-pressed="false">Socken</button>
+                </div>
+                <div class="collection-grid" role="list" aria-live="polite">
+                    <article class="collection-card reveal" data-category="panties" role="listitem">
+                        <div class="collection-card-inner">
+                            <div class="collection-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M20 30 L50 20 L80 30 L75 70 Q50 85 25 70 Z" stroke="var(--rose)" stroke-width="2" fill="none"/><path d="M35 40 Q50 50 65 40" stroke="var(--rose)" stroke-width="1.5" fill="none"/></svg></div>
+                            <h3>Klassische Panties</h3>
+                            <p>Zeitlos elegant, perfekter Tragekomfort</p>
+                            <div class="collection-price">ab 29€</div>
+                            <a href="#contact" class="collection-link"><span>Mehr ansehen</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                        </div>
+                        <div class="collection-card-glow" aria-hidden="true"></div>
+                    </article>
+                    <article class="collection-card reveal" data-category="bras" role="listitem">
+                        <div class="collection-card-inner">
+                            <div class="collection-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M15 50 Q25 30 40 35 Q50 25 60 35 Q75 30 85 50" stroke="var(--rose)" stroke-width="2" fill="none"/><ellipse cx="35" cy="50" rx="18" ry="20" stroke="var(--rose)" stroke-width="2" fill="none"/><ellipse cx="65" cy="50" rx="18" ry="20" stroke="var(--rose)" stroke-width="2" fill="none"/></svg></div>
+                            <h3>Dessous BHs</h3>
+                            <p>Luxuriöser Halt, verführerisches Design</p>
+                            <div class="collection-price">ab 45€</div>
+                            <a href="#contact" class="collection-link"><span>Mehr ansehen</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                        </div>
+                        <div class="collection-card-glow" aria-hidden="true"></div>
+                    </article>
+                    <article class="collection-card reveal" data-category="sets" role="listitem">
+                        <div class="collection-card-inner">
+                            <div class="collection-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><ellipse cx="35" cy="30" rx="15" ry="15" stroke="var(--rose)" stroke-width="2" fill="none"/><ellipse cx="65" cy="30" rx="15" ry="15" stroke="var(--rose)" stroke-width="2" fill="none"/><path d="M25 60 L50 55 L75 60 L70 85 Q50 95 30 85 Z" stroke="var(--rose)" stroke-width="2" fill="none"/></svg></div>
+                            <h3>Exklusive Sets</h3>
+                            <p>Perfekt aufeinander abgestimmt</p>
+                            <div class="collection-price">ab 69€</div>
+                            <a href="#contact" class="collection-link"><span>Mehr ansehen</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                        </div>
+                        <div class="collection-card-glow" aria-hidden="true"></div>
+                    </article>
+                    <article class="collection-card reveal" data-category="bodys" role="listitem">
+                        <div class="collection-card-inner">
+                            <div class="collection-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M30 15 Q50 10 70 15 L75 40 Q50 45 25 40 Z" stroke="var(--rose)" stroke-width="2" fill="none"/><path d="M25 40 L20 90 Q50 100 80 90 L75 40" stroke="var(--rose)" stroke-width="2" fill="none"/></svg></div>
+                            <h3>Verführerische Bodys</h3>
+                            <p>Figurbetont, sinnlich, unvergesslich</p>
+                            <div class="collection-price">ab 55€</div>
+                            <a href="#contact" class="collection-link"><span>Mehr ansehen</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                        </div>
+                        <div class="collection-card-glow" aria-hidden="true"></div>
+                    </article>
+                    <article class="collection-card reveal" data-category="socks" role="listitem">
+                        <div class="collection-card-inner">
+                            <div class="collection-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M30 10 L30 50 Q30 70 45 80 L65 80 Q80 70 80 50 L80 30" stroke="var(--rose)" stroke-width="2" fill="none"/><path d="M30 25 L80 25" stroke="var(--rose)" stroke-width="1.5" fill="none"/><circle cx="55" cy="18" r="5" stroke="var(--rose)" stroke-width="1.5" fill="none"/></svg></div>
+                            <h3>Premium Socken</h3>
+                            <p>LUNARA Branding, höchster Komfort</p>
+                            <div class="collection-price">ab 15€</div>
+                            <a href="#contact" class="collection-link"><span>Mehr ansehen</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                        </div>
+                        <div class="collection-card-glow" aria-hidden="true"></div>
+                    </article>
+                    <article class="collection-card reveal" data-category="custom" role="listitem">
+                        <div class="collection-card-inner">
+                            <div class="collection-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="35" stroke="var(--rose)" stroke-width="2" stroke-dasharray="10 5" fill="none"/><path d="M50 30 L50 70 M30 50 L70 50" stroke="var(--rose)" stroke-width="3" fill="none"/></svg></div>
+                            <h3>Wunsch-Bestellung</h3>
+                            <p>Dein Wunsch wird wahr – auf Anfrage</p>
+                            <div class="collection-price">Auf Anfrage</div>
+                            <a href="#contact" class="collection-link"><span>Kontaktiere mich</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                        </div>
+                        <div class="collection-card-glow" aria-hidden="true"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- RATING -->
+        <section class="section section--rating" id="rating" aria-labelledby="rating-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag reveal">Special</span>
+                    <h2 class="section-title reveal" id="rating-title">Das 6-Punkte <span class="text-gradient">Bewertungssystem</span></h2>
+                </div>
+                <div class="rating-grid" role="list">
+                    <article class="rating-card reveal" role="listitem">
+                        <span class="rating-number" aria-hidden="true">01</span>
+                        <div class="rating-icon" aria-hidden="true">💎</div>
+                        <h3>Qualität</h3>
+                        <p>Premium-Materialien, die sich wie eine zweite Haut anfühlen.</p>
+                        <div class="rating-bar" role="progressbar" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100" aria-label="Qualität: 98%"><div class="rating-bar-fill" data-width="98"></div></div>
+                    </article>
+                    <article class="rating-card reveal" role="listitem">
+                        <span class="rating-number" aria-hidden="true">02</span>
+                        <div class="rating-icon" aria-hidden="true">🎨</div>
+                        <h3>Design</h3>
+                        <p>Ästhetik, die verführt und Selbstbewusstsein stärkt.</p>
+                        <div class="rating-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="Design: 95%"><div class="rating-bar-fill" data-width="95"></div></div>
+                    </article>
+                    <article class="rating-card reveal" role="listitem">
+                        <span class="rating-number" aria-hidden="true">03</span>
+                        <div class="rating-icon" aria-hidden="true">✨</div>
+                        <h3>Komfort</h3>
+                        <p>Ganztägiger Tragekomfort ohne Kompromisse.</p>
+                        <div class="rating-bar" role="progressbar" aria-valuenow="97" aria-valuemin="0" aria-valuemax="100" aria-label="Komfort: 97%"><div class="rating-bar-fill" data-width="97"></div></div>
+                    </article>
+                    <article class="rating-card reveal" role="listitem">
+                        <span class="rating-number" aria-hidden="true">04</span>
+                        <div class="rating-icon" aria-hidden="true">🔐</div>
+                        <h3>Diskretion</h3>
+                        <p>100% diskrete Verpackung und Lieferung garantiert.</p>
+                        <div class="rating-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Diskretion: 100%"><div class="rating-bar-fill" data-width="100"></div></div>
+                    </article>
+                    <article class="rating-card reveal" role="listitem">
+                        <span class="rating-number" aria-hidden="true">05</span>
+                        <div class="rating-icon" aria-hidden="true">⚡</div>
+                        <h3>Schnelligkeit</h3>
+                        <p>Expressversand für dringende Wünsche verfügbar.</p>
+                        <div class="rating-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Schnelligkeit: 92%"><div class="rating-bar-fill" data-width="92"></div></div>
+                    </article>
+                    <article class="rating-card reveal" role="listitem">
+                        <span class="rating-number" aria-hidden="true">06</span>
+                        <div class="rating-icon" aria-hidden="true">💝</div>
+                        <h3>Persönlicher Service</h3>
+                        <p>Individuelle Beratung für deine perfekte Auswahl.</p>
+                        <div class="rating-bar" role="progressbar" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100" aria-label="Service: 99%"><div class="rating-bar-fill" data-width="99"></div></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- REWARDS -->
+        <section class="section section--rewards" id="rewards" aria-labelledby="rewards-title">
+            <div class="container">
+                <div class="rewards-grid">
+                    <div class="rewards-info">
+                        <span class="section-tag reveal">Exklusiv</span>
+                        <h2 class="section-title reveal" id="rewards-title">Dein<br><span class="text-gradient">Belohnungssystem</span></h2>
+                        <p class="reveal">Je mehr du bestellst, desto mehr Vorteile genießt du. Sammle Punkte bei jeder Bestellung und tausche sie im exklusiven Bonus-Shop ein.</p>
+                        <a href="#contact" class="btn-primary btn-glow reveal"><span>Jetzt starten</span></a>
+                    </div>
+                    <div class="rewards-tiers" role="list">
+                        <article class="tier-card reveal" role="listitem">
+                            <div class="tier-icon" aria-hidden="true">🌙</div>
+                            <div class="tier-info"><h3>Mondlicht</h3><p>0 - 100 Punkte • 5% Rabatt auf alles</p></div>
+                            <span class="tier-badge">Start</span>
+                        </article>
+                        <article class="tier-card reveal" role="listitem">
+                            <div class="tier-icon" aria-hidden="true">⭐</div>
+                            <div class="tier-info"><h3>Sternenlicht</h3><p>100 - 300 Punkte • 10% Rabatt + Gratis Versand</p></div>
+                            <span class="tier-badge tier-badge--silver">Silber</span>
+                        </article>
+                        <article class="tier-card reveal" role="listitem">
+                            <div class="tier-icon" aria-hidden="true">💫</div>
+                            <div class="tier-info"><h3>Galaxie</h3><p>300 - 500 Punkte • 15% Rabatt + Exklusive Previews</p></div>
+                            <span class="tier-badge tier-badge--gold">Gold</span>
+                        </article>
+                        <article class="tier-card reveal" role="listitem">
+                            <div class="tier-icon" aria-hidden="true">👑</div>
+                            <div class="tier-info"><h3>Supernova</h3><p>500+ Punkte • 20% Rabatt + VIP Bonus-Shop Zugang</p></div>
+                            <span class="tier-badge tier-badge--vip">VIP</span>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MERCH -->
+        <section class="section section--merch" id="merch" aria-labelledby="merch-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag reveal">Merch</span>
+                    <h2 class="section-title reveal" id="merch-title">LUNARA <span class="text-gradient">Lifestyle</span></h2>
+                </div>
+                <div class="merch-grid" role="list">
+                    <article class="merch-card reveal" role="listitem">
+                        <div class="merch-image">
+                            <div class="merch-placeholder" aria-hidden="true"><svg viewBox="0 0 100 100"><rect x="30" y="25" width="40" height="55" rx="5" fill="none" stroke="var(--rose)" stroke-width="2"/><path d="M40 25 L50 15 L60 25" fill="none" stroke="var(--rose)" stroke-width="2"/><text x="50" y="58" text-anchor="middle" font-family="serif" font-size="8" fill="var(--rose)">LUNARA</text></svg></div>
+                            <span class="merch-badge">NEU</span>
+                        </div>
+                        <div class="merch-details">
+                            <h3>LUNARA Premium T-Shirt</h3>
+                            <p>100% Bio-Baumwolle, Cream mit Rose-Gold Branding</p>
+                            <div class="merch-price">39€</div>
+                            <button class="btn-primary btn-small" type="button">In den Warenkorb</button>
+                        </div>
+                    </article>
+                    <article class="merch-card reveal" role="listitem">
+                        <div class="merch-image">
+                            <div class="merch-placeholder" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M35 20 L35 60 Q35 75 50 80 L50 80 Q65 75 65 60 L65 40" fill="none" stroke="var(--rose)" stroke-width="2"/><path d="M35 35 L65 35" stroke="var(--rose)" stroke-width="2"/><circle cx="50" cy="28" r="4" fill="var(--rose)"/></svg></div>
+                            <span class="merch-badge merch-badge--hot">BESTSELLER</span>
+                        </div>
+                        <div class="merch-details">
+                            <h3>LUNARA Signature Socken</h3>
+                            <p>Premium Baumwolle, dezentes Moon-Logo</p>
+                            <div class="merch-price">19€</div>
+                            <button class="btn-primary btn-small" type="button">In den Warenkorb</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEEDBACK -->
+        <section class="section section--feedback" id="feedback" aria-labelledby="feedback-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag reveal">Kundenstimmen</span>
+                    <h2 class="section-title reveal" id="feedback-title">Was andere <span class="text-gradient">sagen</span></h2>
+                </div>
+                <div class="feedback-slider-wrapper">
+                    <div class="feedback-slider" id="feedbackSlider" aria-label="Kundenbewertungen">
+                        <article class="feedback-card">
+                            <span class="feedback-quote" aria-hidden="true">"</span>
+                            <p class="feedback-text">Absolut diskret und die Qualität ist unglaublich! Ich bin so froh, LUNARA gefunden zu haben.</p>
+                            <div class="feedback-author">
+                                <div class="feedback-avatar" aria-hidden="true">👤</div>
+                                <div><div class="feedback-name" aria-hidden="true">M****a S.</div><div class="feedback-stars" aria-label="5 von 5 Sternen">★★★★★</div></div>
+                            </div>
+                        </article>
+                        <article class="feedback-card">
+                            <span class="feedback-quote" aria-hidden="true">"</span>
+                            <p class="feedback-text">Die persönliche Beratung war so hilfreich. Es wurde genau verstanden, was ich wollte.</p>
+                            <div class="feedback-author">
+                                <div class="feedback-avatar" aria-hidden="true">👤</div>
+                                <div><div class="feedback-name" aria-hidden="true">L***a K.</div><div class="feedback-stars" aria-label="5 von 5 Sternen">★★★★★</div></div>
+                            </div>
+                        </article>
+                        <article class="feedback-card">
+                            <span class="feedback-quote" aria-hidden="true">"</span>
+                            <p class="feedback-text">Schnelle Lieferung, wunderschöne Verpackung. Fühlt sich wirklich wie ein Geschenk an sich selbst an!</p>
+                            <div class="feedback-author">
+                                <div class="feedback-avatar" aria-hidden="true">👤</div>
+                                <div><div class="feedback-name" aria-hidden="true">A**a M.</div><div class="feedback-stars" aria-label="5 von 5 Sternen">★★★★★</div></div>
+                            </div>
+                        </article>
+                        <article class="feedback-card">
+                            <span class="feedback-quote" aria-hidden="true">"</span>
+                            <p class="feedback-text">Das Belohnungssystem ist genial! Nach drei Bestellungen schon auf Gold-Status.</p>
+                            <div class="feedback-author">
+                                <div class="feedback-avatar" aria-hidden="true">👤</div>
+                                <div><div class="feedback-name" aria-hidden="true">S***e R.</div><div class="feedback-stars" aria-label="5 von 5 Sternen">★★★★★</div></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section section--faq" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag reveal">FAQ</span>
+                    <h2 class="section-title reveal" id="faq-title">Häufig gestellte <span class="text-gradient">Fragen</span></h2>
+                </div>
+                <div class="faq-container" role="list">
+                    <div class="faq-item reveal" role="listitem">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1"><span>Wie läuft die Bestellung ab?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+                        <div class="faq-answer" id="faq-answer-1" role="region"><p>Kontaktiere mich über das Formular oder direkt per E-Mail. Wir besprechen deine Wünsche und ich sende dir eine personalisierte Auswahl. Nach deiner Bestätigung erfolgt diskrete Zahlung und Versand.</p></div>
+                    </div>
+                    <div class="faq-item reveal" role="listitem">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2"><span>Wie diskret ist der Versand?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+                        <div class="faq-answer" id="faq-answer-2" role="region"><p>100% diskret. Neutrale Verpackung ohne Hinweis auf den Inhalt, anonymer Absender. Niemand wird wissen, was in deinem Paket ist.</p></div>
+                    </div>
+                    <div class="faq-item reveal" role="listitem">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3"><span>Kann ich individuelle Wünsche äußern?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+                        <div class="faq-answer" id="faq-answer-3" role="region"><p>Absolut! Individuelle Wünsche werden nach Absprache und Genehmigung schnell umgesetzt. Ich freue mich auf deine Ideen.</p></div>
+                    </div>
+                    <div class="faq-item reveal" role="listitem">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4"><span>Welche Zahlungsmethoden gibt es?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+                        <div class="faq-answer" id="faq-answer-4" role="region"><p>PayPal, Überweisung und diskrete Kryptowährungen. Alle Zahlungen erscheinen neutral auf deinem Kontoauszug.</p></div>
+                    </div>
+                    <div class="faq-item reveal" role="listitem">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5"><span>Wie funktioniert das Punkte-System?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+                        <div class="faq-answer" id="faq-answer-5" role="region"><p>Pro 10€ Bestellwert erhältst du 1 Punkt. Punkte können im Bonus-Shop gegen exklusive Artikel, Rabatte und VIP-Vorteile eingetauscht werden.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="section section--newsletter" id="contact" aria-labelledby="newsletter-title">
+            <div class="container">
+                <div class="newsletter-content">
+                    <span class="section-tag reveal">Newsletter</span>
+                    <h2 class="section-title reveal" id="newsletter-title">Bleib auf dem <span class="text-gradient">Laufenden</span></h2>
+                    <p class="reveal">Exklusive Previews, Rabattcodes und News direkt in dein Postfach. Diskret und unverbindlich.</p>
+                    <form class="newsletter-form reveal" id="newsletterForm" novalidate>
+                        <!-- Honeypot -->
+                        <div style="position:absolute;left:-9999px;"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+                        <div class="form-group">
+                            <input type="email" id="emailInput" name="email" placeholder="deine@email.de" required aria-describedby="email-error" autocomplete="email">
+                            <label for="emailInput">E-Mail Adresse</label>
+                            <span id="email-error" class="form-error" role="alert" aria-live="polite"></span>
+                        </div>
+                        <button type="submit" class="btn-primary btn-glow">
+                            <span>Anmelden</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                        </button>
+                    </form>
+                    <div class="newsletter-success" id="newsletterSuccess" role="status" aria-live="polite" hidden>
+                        <div class="success-icon" aria-hidden="true">✓</div>
+                        <p>Willkommen bei LUNARA! Check deine E-Mails.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-marquee" aria-hidden="true"><span>LUNARA • CURATED INTIMACY • LUNARA • CURATED INTIMACY • LUNARA • CURATED INTIMACY • LUNARA • CURATED INTIMACY • </span></div>
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#hero" class="footer-logo" aria-label="LUNARA - Zur Startseite">
+                            <svg class="footer-logo-icon" viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M25 5 Q40 25 25 45" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+                            <span>LUNARA</span>
+                        </a>
+                        <p>Curated Intimacy. Exklusive Dessous & Lingerie, handverlesen und diskret zu dir geliefert.</p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link" aria-label="Instagram (folgt bald)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1.5"/></svg></a>
+                            <a href="mailto:contact@lunara.de" class="social-link" aria-label="E-Mail senden"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+                        </div>
+                    </div>
+                    <div class="footer-links-group">
+                        <h4>Navigation</h4>
+                        <nav class="footer-links" aria-label="Footer Navigation">
+                            <a href="#about">Über mich</a>
+                            <a href="#collection">Kollektion</a>
+                            <a href="#rewards">Belohnungen</a>
+                            <a href="#merch">Merch</a>
+                        </nav>
+                    </div>
+                    <div class="footer-links-group">
+                        <h4>Rechtliches</h4>
+                        <nav class="footer-links" aria-label="Rechtliche Links">
+                            <a href="#faq">FAQ</a>
+                            <a href="impressum.html">Impressum</a>
+                            <a href="datenschutz.html">Datenschutz</a>
+                            <a href="agb.html">AGB</a>
+                        </nav>
+                    </div>
+                    <div class="footer-links-group">
+                        <h4>Kontakt</h4>
+                        <div class="footer-links">
+                            <a href="mailto:contact@lunara.de">contact@lunara.de</a>
+                            <p>Emsdetten, Deutschland</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2026 LUNARA. Alle Rechte vorbehalten.</p>
+                    <p>Made with ♡ für diskrete Eleganz</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="login-title" hidden>
+        <div class="modal-overlay" tabindex="-1"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Schließen"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+            <div class="modal-header">
+                <div class="modal-logo" aria-hidden="true"><svg viewBox="0 0 50 50"><circle cx="25" cy="25" r="22" fill="none" stroke="var(--rose)" stroke-width="1.5"/><path d="M25 5 Q40 25 25 45" fill="none" stroke="var(--rose)" stroke-width="1"/></svg></div>
+                <h2 id="login-title">Willkommen zurück</h2>
+                <p>Melde dich an, um auf dein Konto zuzugreifen</p>
+            </div>
+            <form class="login-form" id="loginForm" novalidate>
+                <div class="form-group">
+                    <input type="email" id="loginEmail" name="email" placeholder=" " required autocomplete="email" aria-describedby="login-email-error">
+                    <label for="loginEmail">E-Mail</label>
+                    <span id="login-email-error" class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="loginPassword" name="password" placeholder=" " required autocomplete="current-password" aria-describedby="login-password-error">
+                    <label for="loginPassword">Passwort</label>
+                    <button type="button" class="password-toggle" aria-label="Passwort anzeigen" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                    <span id="login-password-error" class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-options">
+                    <label class="checkbox-wrapper">
+                        <input type="checkbox" id="rememberMe" name="remember">
+                        <span class="checkbox-custom" aria-hidden="true"></span>
+                        <span>Angemeldet bleiben</span>
+                    </label>
+                    <a href="#" class="forgot-link">Passwort vergessen?</a>
+                </div>
+                <button type="submit" class="btn-primary btn-full"><span>Anmelden</span></button>
+                <p class="register-text">Noch kein Konto? <a href="#" class="register-link">Registrieren</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- TOAST CONTAINER -->
+    <div class="toast-container" id="toastContainer" role="region" aria-live="polite" aria-label="Benachrichtigungen"></div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator && LUNARA_CONFIG.FEATURES.serviceWorker) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(reg => console.log('🌙 Service Worker registered:', reg.scope))
+                    .catch(err => console.warn('Service Worker registration failed:', err));
+            });
+        }
+    </script>
+</body>
+</html>
